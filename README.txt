@@ -2,8 +2,8 @@
 Contributors: constantcontact, webdevstudios, znowebdev, jmichaelward, ggwicz, ravedev, newyorkerlaura
 Tags: Constant Contact, WooCommerce, email marketing, marketing automation, abandoned cart
 Requires at least: 5.2.2
-Tested up to: 7.0
-Stable tag: 2.4.3
+Tested up to: 7.1.3
+Stable tag: 2.4.4
 Requires PHP: 7.2
 License: GPLv3
 
@@ -71,9 +71,10 @@ You've connected your WooCommerce store to Constant Contact, promoted your WooCo
 
 == Changelog ==
 
-= NEXT =
+= 2.4.4 =
 * Fixed: Marketing opt-in from the WooCommerce Checkout block is now saved in the same format as the classic checkout, so returning customers' preferences are remembered correctly.
 * Added: One-time migration that converts previously saved Checkout block opt-in values on users and orders (including HPOS) to the standard format.
+* Updated: Constant Contact dashboard URLs.
 
 = 2.4.3 =
 * Updated: URLs for links that send users to Constant Contact dashboard.
