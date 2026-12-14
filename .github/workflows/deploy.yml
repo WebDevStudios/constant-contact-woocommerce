@@ -16,9 +16,13 @@ jobs:
       uses: shivammathur/setup-php@v2
       with: 
         php-version: '7.4'
-        tools: composer:v1
+        tools: composer:v2
     - name: Install dependencies
       run: composer install --no-dev --prefer-dist --no-scripts --no-interaction --no-progress --optimize-autoloader
+    - name: Set up Node
+      uses: actions/setup-node@v4
+      with:
+        node-version-file: '.nvmrc'
     - name: Build
       run: |
         npm install
