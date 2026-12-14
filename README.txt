@@ -72,6 +72,8 @@ You've connected your WooCommerce store to Constant Contact, promoted your WooCo
 == Changelog ==
 
 = 2.4.4 =
+* Fixed: Marketing opt-in from the WooCommerce Checkout block is now saved in the same format as the classic checkout, so returning customers' preferences are remembered correctly.
+* Added: One-time migration that converts previously saved Checkout block opt-in values on users and orders (including HPOS) to the standard format.
 * Updated: Constant Contact dashboard URLs.
 
 = 2.4.3 =
