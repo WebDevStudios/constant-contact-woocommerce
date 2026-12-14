@@ -2,7 +2,7 @@
  * HandleAdminNotifDismiss.
  *
  * @package WebDevStudios\CCForWoo
- * @since   NEXT
+ * @since unknown
  */
 export default class HandleAdminNotifDismiss {
 
@@ -10,7 +10,7 @@ export default class HandleAdminNotifDismiss {
 	 * @constructor
 	 *
 	 * @author Biplav Subedi <biplav.subedi@webdevstudios.com>
-	 * @since NEXT
+	 * @since unknown
 	 */
 	constructor() {
 		this.els = {};
@@ -20,7 +20,7 @@ export default class HandleAdminNotifDismiss {
 	 * Init ccWoo admin JS.
 	 *
 	 * @author Biplav Subedi <biplav.subedi@webdevstudios.com>
-	 * @since NEXT
+	 * @since unknown
 	 */
 	init() {
 		this.cacheEls();
@@ -31,7 +31,7 @@ export default class HandleAdminNotifDismiss {
 	 * Cache some DOM elements.
 	 *
 	 * @author Biplav Subedi <biplav.subedi@webdevstudios.com>
-	 * @since NEXT
+	 * @since unknown
 	 */
 	cacheEls() {
 		this.els.dismissNotification = document.querySelector('#cc-woo-review-dismiss');
@@ -41,7 +41,7 @@ export default class HandleAdminNotifDismiss {
 	 * Bind callbacks to events.
 	 *
 	 * @author Biplav Subedi <biplav.subedi@webdevstudios.com>
-	 * @since NEXT
+	 * @since unknown
 	 */
 	bindEvents() {
 		if (null !== this.els.dismissNotification) {
@@ -70,7 +70,7 @@ export default class HandleAdminNotifDismiss {
 	/**
 	 * Handle admin notice dismissal
 	 * @param nonce
-	 * @since NEXT
+	 * @since unknown
 	 */
 	handleDismiss( nonce ) {
 		const url = cc_woo_ajax.ajax_url;
@@ -99,7 +99,7 @@ export default class HandleAdminNotifDismiss {
 	/**
 	 * Handle admin notice already reviewed dismissal
 	 * @param nonce
-	 * @since NEXT
+	 * @since unknown
 	 */
 	handleAlreadyReviewed( nonce ) {
 		const url = cc_woo_ajax.ajax_url;

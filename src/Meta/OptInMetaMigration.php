@@ -30,7 +30,7 @@ class OptInMetaMigration extends Service {
 	/**
 	 * Current version of the migration. Bump this to re-run it after future changes.
 	 *
-	 * @since NEXT
+	 * @since 2.4.4
 	 * @var string
 	 */
 	const VERSION = '1';
@@ -38,7 +38,7 @@ class OptInMetaMigration extends Service {
 	/**
 	 * Option that records which version of the migration has completed.
 	 *
-	 * @since NEXT
+	 * @since 2.4.4
 	 * @var string
 	 */
 	const VERSION_OPTION_NAME = 'cc_woo_opt_in_meta_migration_version';
@@ -48,7 +48,7 @@ class OptInMetaMigration extends Service {
 	 *
 	 * '0' isn't written by the block path, but is mapped defensively.
 	 *
-	 * @since NEXT
+	 * @since 2.4.4
 	 * @var array
 	 */
 	const VALUE_MAP = [
@@ -60,7 +60,7 @@ class OptInMetaMigration extends Service {
 	/**
 	 * Register hooks with WordPress.
 	 *
-	 * @since NEXT
+	 * @since 2.4.4
 	 */
 	public function register_hooks() {
 		add_action( 'admin_init', [ $this, 'maybe_migrate' ] );
@@ -69,7 +69,7 @@ class OptInMetaMigration extends Service {
 	/**
 	 * Run the migration if it hasn't completed for the current version yet.
 	 *
-	 * @since NEXT
+	 * @since 2.4.4
 	 */
 	public function maybe_migrate() {
 		if ( self::VERSION === get_option( self::VERSION_OPTION_NAME ) ) {
@@ -88,7 +88,7 @@ class OptInMetaMigration extends Service {
 	 * `woocommerce_update_order` and any order webhooks for every historical order.
 	 * The UPDATEs are idempotent, so a concurrent or repeated run is harmless.
 	 *
-	 * @since NEXT
+	 * @since 2.4.4
 	 */
 	public function migrate() {
 		global $wpdb;
@@ -106,7 +106,7 @@ class OptInMetaMigration extends Service {
 	/**
 	 * Normalize legacy values in a single meta table.
 	 *
-	 * @since NEXT
+	 * @since 2.4.4
 	 *
 	 * @param string   $table       Fully-prefixed meta table name.
 	 * @param string   $object_col  Column holding the object ID.
@@ -151,7 +151,7 @@ class OptInMetaMigration extends Service {
 	/**
 	 * Invalidate cached user meta.
 	 *
-	 * @since NEXT
+	 * @since 2.4.4
 	 *
 	 * @param int $user_id User ID.
 	 */
@@ -162,7 +162,7 @@ class OptInMetaMigration extends Service {
 	/**
 	 * Invalidate cached meta for a post-table order.
 	 *
-	 * @since NEXT
+	 * @since 2.4.4
 	 *
 	 * @param int $post_id Order post ID.
 	 */
@@ -174,7 +174,7 @@ class OptInMetaMigration extends Service {
 	/**
 	 * Invalidate WooCommerce's cached order object (HPOS caches meta on it).
 	 *
-	 * @since NEXT
+	 * @since 2.4.4
 	 *
 	 * @param int $order_id Order ID.
 	 */

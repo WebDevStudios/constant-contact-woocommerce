@@ -150,7 +150,7 @@ class CheckoutBlockNewsletter {
 	 * The block checkout hands us a bool from sanitize_agreement_value(); WordPress would
 	 * otherwise persist that as '1' / '', which the readers below don't recognise.
 	 *
-	 * @since NEXT
+	 * @since 2.4.4
 	 *
 	 * @param mixed $value Raw or sanitized checkbox value.
 	 *
