@@ -16,3 +16,6 @@ webpack.config.js
 cypress.example.json
 package.json
 package-lock.json
+/releases
+/composer.json
+/composer.lock
